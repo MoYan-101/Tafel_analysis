@@ -1,0 +1,30 @@
+# Local environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local/generated runtime output
+warnings
+tafel_plot/
+results/
+
+# Archives and bulky raw bundles
+Z-Miscellaneous/
+*.zip
+
+# Literature PDFs may be copyrighted; keep citations/notes in repo instead.
+Literature/*.pdf
+
+# Publisher figure images bundled with the external release dataset are not
+# covered by the same license as the tabular data.
+release-dataset-NC/records/**/*.png
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

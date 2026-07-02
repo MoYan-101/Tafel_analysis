@@ -1,0 +1,23 @@
+name: tafel-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - tafel
+      - pandas
+      - openpyxl
+      - numpy
+      - scipy
+      - scikit-learn
+      - optuna
+      - plotly
+      - kaleido
+      - matplotlib
+      - seaborn
+      - pymc
+      - arviz
+      - jupyter
+      - tqdm
+      - pyyaml
